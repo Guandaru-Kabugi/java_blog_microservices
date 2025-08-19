@@ -1,0 +1,6 @@
+services:
+  rabbitmq-management:
+    image: rabbitmq:3.12.4-management
+    ports:
+      - "15672:15672"
+      - "5672:5672"
