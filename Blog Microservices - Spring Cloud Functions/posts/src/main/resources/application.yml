@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: posts
+  datasource:
+    url: jdbc:mysql://localhost:3306/policy_db
+    username: async
+    password: Alex.,g4376.
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database: mysql
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    show-sql: true
+    hibernate:
+      ddl-auto: create-drop
+server:
+  port: 8001
+eureka:
+  instance:
+    hostname: posts
+    prefer-ip-address: true
+  client:
+    register-with-eureka: true
+    fetch-registry: true
