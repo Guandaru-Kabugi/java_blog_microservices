@@ -2,9 +2,9 @@ spring:
   application:
     name: users
   datasource:
-    url: jdbc:mysql://localhost:3306/users_db
-    username: async
-    password: Alex.,g4376.
+    url: jdbc:mysql://localhost:3306/users_db?createDatabaseIfNotExist=true
+    username: root
+    password: Alex4376.,g
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     database: mysql
